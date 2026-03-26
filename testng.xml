@@ -4,6 +4,9 @@
     <listeners>
         <listener class-name="utils.TestListener"/>
     </listeners>
+    <listeners>
+        <listener class-name="utils.TestListener"/>
+    </listeners>
 
     <test name="Automation Tests">
         <classes>
